@@ -1,0 +1,446 @@
+[
+  {
+    "number": 0,
+    "title": "Course overview and probability review",
+    "unit": "Preparation",
+    "slides": null,
+    "practice": "https://raw.githubusercontent.com/guoqi1123/ml1-s2024/main/assignments/hw0.pdf",
+    "practiceNumber": 0,
+    "practiceSource": "Qi Guo",
+    "resources": [
+      {
+        "label": "Python basics",
+        "url": "resources/#tutorial-python-basics"
+      },
+      {
+        "label": "Probability review",
+        "url": "resources/#tutorial-probability"
+      }
+    ],
+    "keywords": "diagnostic prerequisites probability review Bayes rule conditioning"
+  },
+  {
+    "number": 1,
+    "title": "Linear Regression Concept and Geometry",
+    "unit": "Regression and optimization",
+    "slides": "https://drive.google.com/file/d/1blslJnO-OB8RJnRd7v963KXs45vOGNR2/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/197TwTHq8uwJpxiQy41NQ-yNTOewgVY01/view?usp=drive_link",
+    "practiceNumber": 1,
+    "resources": [
+      {
+        "label": "Linear algebra review",
+        "url": "resources/#tutorial-linear-algebra"
+      },
+      {
+        "label": "Linear regression demo",
+        "url": "resources/#demo-linear-regression"
+      }
+    ],
+    "keywords": "ordinary least squares normal equations projections training loss basis fitting"
+  },
+  {
+    "number": 2,
+    "title": "Underdetermined and overdetermined systems",
+    "unit": "Regression and optimization",
+    "slides": "https://drive.google.com/file/d/1t1KCF6UQ0B_-hQ07NNCKSzvzY4Vz8-v-/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1_q9Zb0y0bbu797bJuXwR7-2Vrqpi4z57/view?usp=drive_link",
+    "practiceNumber": 2,
+    "resources": [
+      {
+        "label": "Regression examples",
+        "url": "resources/#tutorial-regression"
+      },
+      {
+        "label": "Regression with outliers demo",
+        "url": "resources/#demo-regression-outliers"
+      }
+    ],
+    "keywords": "least squares minimum norm pseudoinverse rank column space autoregression"
+  },
+  {
+    "number": 3,
+    "title": "L1 and L2 regularization",
+    "unit": "Regression and optimization",
+    "slides": "https://drive.google.com/file/d/1dHLJAIe7V4OKa_tc0T5SvWA9Sjc6TIe6/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1rrpavBg2lv7sflKud5yVU7v8EuCb91fC/view?usp=drive_link",
+    "practiceNumber": 3,
+    "resources": [
+      {
+        "label": "Ridge and LASSO demo",
+        "url": "resources/#demo-ridge-lasso"
+      }
+    ],
+    "keywords": "ridge LASSO shrinkage sparsity regularization outliers"
+  },
+  {
+    "number": 4,
+    "title": "Kernel Methods",
+    "unit": "Regression and optimization",
+    "slides": "https://drive.google.com/file/d/1FCoUkzI3pvnQEqkqDC57PG7rv0yJVuhk/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1nlI8kgaYFYiZXKVIHqDcRmn0ys1Dnn4l/view?usp=drive_link",
+    "practiceNumber": 4,
+    "resources": [
+      {
+        "label": "Kernel methods demo",
+        "url": "resources/#demo-kernel-methods"
+      }
+    ],
+    "keywords": "kernel trick support vector machines SVM radial basis RBF dual"
+  },
+  {
+    "number": 5,
+    "title": "Optimization, optimality, and convexity",
+    "unit": "Regression and optimization",
+    "slides": "https://drive.google.com/file/d/1f13TiP9DrmkA8kLR0DjYm5jXOmNcGz3s/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1JFqXPD6RJFwWy_pnorBJ3YWcMC9P8brW/view?usp=drive_link",
+    "practiceNumber": 5,
+    "resources": [
+      {
+        "label": "Optimization review",
+        "url": "resources/#tutorial-optimization"
+      },
+      {
+        "label": "CVXPY demo",
+        "url": "resources/#demo-cvx"
+      }
+    ],
+    "keywords": "convex functions Hessian constraints KKT Lagrange CVXPY"
+  },
+  {
+    "number": 6,
+    "title": "Gradient Descent",
+    "unit": "Regression and optimization",
+    "slides": "https://drive.google.com/file/d/1X0g82XlYUfIGMf5LuTFOfYELYX2kxjX1/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1vB6YgmY3GrKv9G7ZNCzhQM3dRrevRZAj/view?usp=drive_link",
+    "practiceNumber": 6,
+    "resources": [
+      {
+        "label": "Gradient descent demo",
+        "url": "resources/#demo-gradient-descent"
+      }
+    ],
+    "keywords": "step size momentum stochastic gradient descent SGD convergence"
+  },
+  {
+    "number": 7,
+    "title": "Linear Discriminant Analysis",
+    "unit": "Classification and estimation",
+    "slides": "https://drive.google.com/file/d/1BX5a42XX9LCGCycPmmdTksXy1EM3ja4X/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1yFf2R1Pvq-eGUv0oclm0Ki3os2X6VU2F/view?usp=drive_link",
+    "practiceNumber": 7,
+    "resources": [
+      {
+        "label": "Classification notes",
+        "url": "resources/#notes-classification"
+      }
+    ],
+    "keywords": "Fisher LDA discriminant Gaussian decision boundary"
+  },
+  {
+    "number": 8,
+    "title": "Linear Separability",
+    "unit": "Classification and estimation",
+    "slides": "https://drive.google.com/file/d/1caYgp9guvqowb-v6bz7p4Hm_rY8EA6xF/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1SQ0h4wmAtBznJ9BilKNWsrsZKPSOeekM/view?usp=drive_link",
+    "practiceNumber": 8,
+    "keywords": "linear separator separating hyperplane multiclass one versus all"
+  },
+  {
+    "number": 9,
+    "title": "Bayesian Decision",
+    "unit": "Classification and estimation",
+    "slides": "https://drive.google.com/file/d/1KntYhxLgMm-TgEp-70kUT-YtHkrI0tki/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1VKbmkx1LYcQcLBem9dgjKIpy3A2TRshq/view?usp=drive_link",
+    "practiceNumber": 9,
+    "resources": [
+      {
+        "label": "Probability review",
+        "url": "resources/#tutorial-probability"
+      },
+      {
+        "label": "Bayesian decision demo",
+        "url": "resources/#demo-bayesian-decision-rule"
+      }
+    ],
+    "keywords": "Bayes rule posterior Gaussian class conditional prior"
+  },
+  {
+    "number": 10,
+    "title": "Probability of error and decision costs",
+    "unit": "Classification and estimation",
+    "slides": "https://drive.google.com/file/d/1h1jhvb1R5Kyr1XgmehtmgPE8bYVWaYPR/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/10or8HUXOsxjQYVfKrOslUAdjuehZClvr/view?usp=drive_link",
+    "practiceNumber": 10,
+    "keywords": "Bayes risk ROC precision recall true positive false positive"
+  },
+  {
+    "number": 11,
+    "title": "Model parameter estimation",
+    "unit": "Classification and estimation",
+    "slides": "https://drive.google.com/file/d/1MMh7QXaYdUwfdrZr4Q3LpVhNdJcmRdyN/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1yA7BvegKqTYO3AGXrTpCqTJITQpoGjaf/view?usp=drive_link",
+    "practiceNumber": 11,
+    "keywords": "likelihood MLE posterior MAP conjugate prior"
+  },
+  {
+    "number": 12,
+    "title": "Bayesian classification and least squares",
+    "unit": "Classification and estimation",
+    "slides": "https://drive.google.com/file/d/1_gP6JR-8-zrxaQuWbNqNQfZq9BxpIIyO/view?usp=drive_link",
+    "practice": null,
+    "keywords": "least squares likelihood classification surrogate loss regression"
+  },
+  {
+    "number": 13,
+    "title": "Adversarial Vulnerability of Classifiers",
+    "unit": "Classifier robustness",
+    "slides": "https://drive.google.com/file/d/1xmtkNfPubRVOhGZp_R1SG5PcQemDHBBZ/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1jAQ_iJrhIvUsIBmwU1LGquiBRn267MIN/view?usp=drive_link",
+    "practiceNumber": 13,
+    "keywords": "robustness sensitivity decision boundary input perturbations"
+  },
+  {
+    "number": 14,
+    "title": "Minimum-Norm Perturbation",
+    "unit": "Classifier robustness",
+    "slides": "https://drive.google.com/file/d/1At-3lQQol5ZNTCCq6znxaDLOy_4LcJrk/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1laLf7LSUnC21oYCVE3-ST15RKFGtKphd/view?usp=drive_link",
+    "practiceNumber": 14,
+    "keywords": "robustness minimum norm distance decision boundary"
+  },
+  {
+    "number": 15,
+    "title": "Max-loss and regularized perturbation",
+    "unit": "Classifier robustness",
+    "slides": "https://drive.google.com/file/d/1-OyGrawrSOIdq8RzPiv5_LxGfhPLZY_A/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1cpHT8F2O5Ek_dVD-A53J2Khw5_U5Ig7P/view?usp=drive_link",
+    "practiceNumber": 15,
+    "keywords": "robustness max loss regularization perturbations"
+  },
+  {
+    "number": 16,
+    "title": "Improving robustness",
+    "unit": "Classifier robustness",
+    "slides": "https://drive.google.com/file/d/1R97FLiJOsVWUNUQCysB5JAZy7Qlt5bDI/view?usp=sharing",
+    "practice": "https://drive.google.com/file/d/16pnFsbpPP1lOXLQGXCHwVGzpYOq8kLIh/view?usp=drive_link",
+    "practiceNumber": 16,
+    "keywords": "robust training preprocessing randomization defense"
+  },
+  {
+    "number": 17,
+    "title": "Variational autoencoders",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1QijW2BaF6GEqCzwPMy99SpfXJWc2zMEh/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1MTb_x0uxvwcKh-DJoYU251o2-SP4HEiZ/view?usp=drive_link",
+    "practiceNumber": 17,
+    "keywords": "VAE generative latent variables encoder decoder"
+  },
+  {
+    "number": 18,
+    "title": "VAE evidence lower bound",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1fB9RIk_ivVRaD7vfRdlkv_rDd2Hsrv59/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1D7aIhzdfVi8AvzVE2n3uAEQ_nHjnxoi-/view?usp=drive_link",
+    "practiceNumber": 18,
+    "keywords": "ELBO Jensen inequality KL divergence VAE variational inference"
+  },
+  {
+    "number": 19,
+    "title": "Reparameterization Trick",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1qYKfCDoz85bDSmLco7wsO7QmaozTKCyJ/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1zuwdPqv7KydjUmJoqGqQ3nect42rRWQx/view?usp=drive_link",
+    "practiceNumber": 19,
+    "keywords": "VAE sampling differentiation gradients"
+  },
+  {
+    "number": 20,
+    "title": "DDPM building blocks",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1gu8YYr9hmKz95ZOUXyD5jfdPhoRsP6R8/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1SDxI8XsERIs7v_AeR8EhekxQLSyX6h2A/view?usp=drive_link",
+    "practiceNumber": 20,
+    "resources": [
+      {
+        "label": "Diffusion models tutorial",
+        "url": "resources/#diffusion-tutorial"
+      }
+    ],
+    "keywords": "diffusion forward noising Gaussian generative Markov chain"
+  },
+  {
+    "number": 21,
+    "title": "DDPM evidence lower bound",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1bHgIwYzQlNKtfNTgjYlXSP5eqdExUk_2/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1LpZxN455_EBKSjHa7_Pu9JMXtFujIteH/view?usp=drive_link",
+    "practiceNumber": 21,
+    "keywords": "diffusion ELBO consistency reconstruction prior"
+  },
+  {
+    "number": 22,
+    "title": "DDPM denoising",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1CsSxr1rz5EtOVA4_wwJ25640G6nzfkfr/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1Km5RSjo_MxxFc1j_gXHb9nfmJsi_Gn1a/view?usp=drive_link",
+    "practiceNumber": 22,
+    "keywords": "diffusion reverse Gaussian conditional posterior denoiser"
+  },
+  {
+    "number": 23,
+    "title": "Training and Inference of DDPM",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1r31TH71lLbRZ6REBhOUvZ3gGSxfR418-/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1T6AVRNZmerChn7zFDbvn0ntGFWUIqbEi/view?usp=drive_link",
+    "practiceNumber": 23,
+    "keywords": "diffusion noise prediction training sampling reverse process"
+  },
+  {
+    "number": 24,
+    "title": "Score matching and Langevin Sampling",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1GdKP8wM2elRj-1-nZaQBALiVS1txRZZF/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1L9nbi716IDltBp3khG2gM57tmtesAou2/view?usp=drive_link",
+    "practiceNumber": 24,
+    "keywords": "Langevin dynamics score gradient log density diffusion sampling"
+  },
+  {
+    "number": 25,
+    "title": "Score matching techniques",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1xWzeZFfusT3QuU-zDMn73y7yqZlvYrNN/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1y5EzTSdJPSLBAyGjYwkIyVrSul1gXow4/view?usp=drive_link",
+    "practiceNumber": 25,
+    "keywords": "explicit implicit denoising score matching diffusion"
+  },
+  {
+    "number": 26,
+    "title": "Stochastic differential equations",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/18a9Qk4bCyZ90vObAhP4BWkUkT_0qnh7b/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1yOanNh6bdErBYr-zVfvlYy2mQy1WxyaN/view?usp=drive_link",
+    "practiceNumber": 26,
+    "keywords": "SDE forward reverse continuous time diffusion"
+  },
+  {
+    "number": 27,
+    "title": "Brownian Motion",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1NWEnorCzlEXEcHSD_CePOBztJU_4Fn6O/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1QdImAvH-iyeidwojOTumaskoyxyFrWRE/view?usp=drive_link",
+    "practiceNumber": 27,
+    "keywords": "Wiener process random walk diffusion heat equation"
+  },
+  {
+    "number": 28,
+    "title": "Fokker-Planck Equation",
+    "unit": "Generative models",
+    "slides": "https://drive.google.com/file/d/1IKtA9yfwiXGrmLJZgn6_R0sopl2ty7kK/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/12mBULBsXeBIZ9D_yFhqMbQGcnTYlmfAX/view?usp=drive_link",
+    "practiceNumber": 28,
+    "keywords": "Fokker Planck probability density diffusion Markov process"
+  },
+  {
+    "number": 29,
+    "title": "Is learning feasible?",
+    "unit": "Learning theory",
+    "slides": "https://drive.google.com/file/d/1pwfcX9fG3vxzZeaWRT_z3oMxOChaJ0XY/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1LAO55d9UsIizlOMycIrgiHtHoyTVGR3g/view?usp=drive_link",
+    "practiceNumber": 30,
+    "resources": [
+      {
+        "label": "Learning theory notes",
+        "url": "resources/#notes-learning-theory"
+      }
+    ],
+    "keywords": "generalization empirical population risk feasible PAC learning"
+  },
+  {
+    "number": 30,
+    "title": "Probability inequalities",
+    "unit": "Learning theory",
+    "slides": "https://drive.google.com/file/d/1y1UI1o1XoTvIAYlDZW5mg3mFDZto8DgY/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1WmfIXCp1WDKG3mRpRgveq7mVjO9Y5Qp_/view?usp=drive_link",
+    "practiceNumber": 29,
+    "keywords": "Markov Chebyshev Chernoff Hoeffding concentration bounds"
+  },
+  {
+    "number": 31,
+    "title": "Generalization bound",
+    "unit": "Learning theory",
+    "slides": "https://drive.google.com/file/d/1qX0RI8FZ67U1eBdcmrE2CTSdjF60rGbF/view?usp=drive_link",
+    "practice": null,
+    "keywords": "PAC empirical risk finite hypothesis class sample complexity"
+  },
+  {
+    "number": 32,
+    "title": "Growth function",
+    "unit": "Learning theory",
+    "slides": "https://drive.google.com/file/d/1_QlwEwTXtgp50yGfK7ulRFRRyalU-eZD/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1QIupDxy1eAaqMNXP9DbIlnebXmmg8Wm5/view?usp=drive_link",
+    "practiceNumber": 32,
+    "keywords": "dichotomy shattering hypothesis class growth function"
+  },
+  {
+    "number": 33,
+    "title": "VC dimension",
+    "unit": "Learning theory",
+    "slides": "https://drive.google.com/file/d/1P_7ti4TpXSjPg8ye4MQLLuVGK0A_jOIV/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/15nJ-2AQ8FU43ylMI8JlFL088QXvBTHDL/view?usp=drive_link",
+    "practiceNumber": 33,
+    "keywords": "Vapnik Chervonenkis VC dimension shattering sample complexity"
+  },
+  {
+    "number": 34,
+    "title": "Bias and Variance",
+    "unit": "Learning theory",
+    "slides": "https://drive.google.com/file/d/115HUTPfkwF7EXjNVmV1tdxEj2I2kZcx1/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1zAOHbBVl0yzTPNMBCC8uE79ZJ8Ry-GD-/view?usp=drive_link",
+    "practiceNumber": 34,
+    "resources": [
+      {
+        "label": "Bias–variance demo",
+        "url": "resources/#demo-bias-variance"
+      }
+    ],
+    "keywords": "bias variance decomposition learning curves prediction error"
+  },
+  {
+    "number": 35,
+    "title": "Overfitting",
+    "unit": "Learning theory",
+    "slides": "https://drive.google.com/file/d/1TixSkJywN-jHwAzullwfKm96QJbJUaBJ/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/19blYXDGpp5PkmcvNzOTksc4VNBxtAQe3/view?usp=drive_link",
+    "practiceNumber": 35,
+    "resources": [
+      {
+        "label": "Overfitting demo",
+        "url": "resources/#demo-overfitting"
+      }
+    ],
+    "keywords": "overfitting noise generalization model complexity"
+  },
+  {
+    "number": 36,
+    "title": "Regularization",
+    "unit": "Learning theory",
+    "slides": "https://drive.google.com/file/d/1TFBXRX4QnlmSGbhBkuj3il1WKOEWCz9k/view?usp=drive_link",
+    "practice": "https://drive.google.com/file/d/1geI_S8m3yFVvqSerSRnRuf5Mb7sgR0XT/view?usp=drive_link",
+    "practiceNumber": 36,
+    "resources": [
+      {
+        "label": "Validation demo",
+        "url": "resources/#demo-validation"
+      }
+    ],
+    "keywords": "penalty regularization soft constraints validation"
+  },
+  {
+    "number": 37,
+    "title": "Practical advice and course wrap-up",
+    "unit": "Learning theory",
+    "slides": "https://drive.google.com/file/d/128OFzcfgJOsx2GdaANrDiyXns3RzXIfv/view?usp=drive_link",
+    "practice": null,
+    "keywords": "debugging sampling bias data snooping objectives optimization"
+  }
+]

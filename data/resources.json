@@ -1,0 +1,218 @@
+{
+  "tutorials": [
+    {
+      "id": "tutorial-python-basics",
+      "title": "Python basics",
+      "description": "Python syntax, functions, arrays, and plotting examples.",
+      "url": "https://web.archive.org/web/20251001062533id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_00_python.pdf"
+    },
+    {
+      "id": "tutorial-linear-algebra",
+      "title": "Linear algebra review",
+      "description": "Vectors, norms, matrices, eigenvalues, and matrix calculus.",
+      "url": "https://web.archive.org/web/20220705025835id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_01_algebra.pdf"
+    },
+    {
+      "id": "tutorial-probability",
+      "title": "Probability review",
+      "description": "Random variables, distributions, expectations, and covariance.",
+      "url": "https://web.archive.org/web/20260520015551id_/https://engineering.purdue.edu/ChanGroup/ECE50024/files/Tutorial_02_prob.pdf"
+    },
+    {
+      "id": "tutorial-regression",
+      "title": "Linear regression examples",
+      "description": "Set up regression models and fit their coefficients through worked examples.",
+      "url": "https://web.archive.org/web/20240528004950id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_03_regression.pdf"
+    },
+    {
+      "id": "tutorial-optimization",
+      "title": "Optimization review",
+      "description": "Unconstrained and constrained optimization, convexity, and Lagrange multipliers.",
+      "url": "https://web.archive.org/web/20220705025100id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_04_optima.pdf"
+    },
+    {
+      "id": "tutorial-image-processing",
+      "title": "Python for image processing",
+      "description": "Read, display, and manipulate images as arrays in Python.",
+      "url": "https://drive.google.com/file/d/14NdUkQmDVJ_CwidGtBFVjCSInB-5ZNat/view?usp=drive_link"
+    },
+    {
+      "id": "tutorial-numpy-matrices",
+      "title": "Python for matrices",
+      "description": "Create, index, and operate on NumPy vectors and matrices.",
+      "url": "https://drive.google.com/file/d/1YuZEDifzWqsZ_jKP9GpQfUg32l2gJ_dA/view?usp=drive_link"
+    },
+    {
+      "id": "tutorial-plotting",
+      "title": "Python for plotting",
+      "description": "Build and label Python figures for data and model outputs.",
+      "url": "https://drive.google.com/file/d/1D-b_AYub_Ox6XZJbnnPUyLCPtBsIhmle/view?usp=drive_link"
+    }
+  ],
+  "demos": [
+    {
+      "id": "demo-linear-regression",
+      "title": "Linear regression",
+      "description": "Fit a line by least squares and visualize predictions.",
+      "url": "https://web.archive.org/web/20241211155137id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_01.html"
+    },
+    {
+      "id": "demo-regression-outliers",
+      "title": "Linear regression with outliers",
+      "description": "Compare fitting methods on data with outliers.",
+      "url": "https://web.archive.org/web/20241211145644id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_02.html"
+    },
+    {
+      "id": "demo-ridge-lasso",
+      "title": "Ridge and LASSO",
+      "description": "Compare ridge and LASSO fits as the regularization weight varies.",
+      "url": "https://web.archive.org/web/20241211161828id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_03.html"
+    },
+    {
+      "id": "demo-cvx",
+      "title": "Convex optimization with CVXPY",
+      "description": "Express optimization problems in Python and solve them with CVXPY.",
+      "url": "https://web.archive.org/web/20240721215236id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_04.html"
+    },
+    {
+      "id": "demo-gradient-descent",
+      "title": "Gradient descent",
+      "description": "Compare gradient descent, momentum, and stochastic updates.",
+      "url": "https://web.archive.org/web/20240719031408id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_05.html"
+    },
+    {
+      "id": "demo-constrained-optimization",
+      "title": "Constrained optimization",
+      "description": "Project a vector onto a simplex and compare with a CVXPY solution.",
+      "url": "https://web.archive.org/web/20240719043425id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_06.html"
+    },
+    {
+      "id": "demo-kernel-methods",
+      "title": "Kernel methods",
+      "description": "Compare feature mappings and kernel functions in a Colab notebook from Spring 2024.",
+      "url": "https://colab.research.google.com/drive/1MLeV_6qLEID8SeM5r8DGl1PZ1jZYon2W"
+    },
+    {
+      "id": "demo-bayesian-decision-rule",
+      "title": "Bayesian decision rule",
+      "description": "Explore Gaussian classification boundaries in a Colab notebook from Spring 2024.",
+      "url": "https://colab.research.google.com/drive/1DSN0z1GNAyok8_gC1YbyzmU_xN5Vho7J"
+    },
+    {
+      "id": "demo-mnist",
+      "title": "MNIST classification and denoising",
+      "description": "Train a convolutional classifier and an autoencoder in a Colab notebook from Spring 2024.",
+      "url": "https://colab.research.google.com/drive/1C8tLA5__49o-_3vFk3paxPMfHOgYUctG?usp=sharing"
+    },
+    {
+      "id": "demo-bias-variance",
+      "title": "Bias and variance",
+      "description": "See how repeated fitting on new samples changes prediction error in a Colab notebook from Spring 2024.",
+      "url": "https://colab.research.google.com/drive/1csJzHHXsKRl7nikCWSHgXdOumiGEHN0w"
+    },
+    {
+      "id": "demo-overfitting",
+      "title": "Overfitting and regularization",
+      "description": "Explore model complexity, noise, and the effect of LASSO penalization in a Colab notebook from Spring 2024.",
+      "url": "https://colab.research.google.com/drive/1h2UtMI6dTSW0Fm8zqA93QzYduK4KOWoi?usp=sharing"
+    },
+    {
+      "id": "demo-validation",
+      "title": "Validation",
+      "description": "Compare regression models by out-of-sample performance in a Colab notebook from Spring 2024.",
+      "url": "https://colab.research.google.com/drive/1NUhyJYuyCbnVm3F3IKElh_UJ2tUh9j_C"
+    }
+  ],
+  "references": [
+    {
+      "id": "notes-background",
+      "title": "Course notes · Background",
+      "description": "Stanley Chan’s notes on linear algebra, PCA, probability, and Gaussian whitening.",
+      "url": "https://drive.google.com/file/d/1S6_yHD4NVor4fh5pOLv8SxPT8bM73DgS/view?usp=sharing"
+    },
+    {
+      "id": "notes-regression",
+      "title": "Course notes · Regression",
+      "description": "Stanley Chan’s treatment of linear regression, robust fitting, regularization, and optimization.",
+      "url": "https://drive.google.com/file/d/18Gp_dgoejhYIf_vBUBJpEc3bN-hS4ugh/view?usp=sharing"
+    },
+    {
+      "id": "notes-classification",
+      "title": "Course notes · Classification",
+      "description": "Stanley Chan’s treatment of classification, including logistic regression, perceptrons, and support vector machines.",
+      "url": "https://drive.google.com/file/d/1WKmghpgptRDymaNBK6pwlDunc0LxtajQ/view?usp=sharing"
+    },
+    {
+      "id": "notes-learning-theory",
+      "title": "Course notes · Learning theory",
+      "description": "Stanley Chan’s notes on generalization, PAC learning, VC dimension, and the bias–variance trade-off.",
+      "url": "https://drive.google.com/file/d/1954AZCVJpSIF5RVGS1fRsjpQdCj-ew1x/view?usp=sharing"
+    },
+    {
+      "id": "diffusion-tutorial",
+      "title": "Tutorial on diffusion models",
+      "description": "Stanley Chan’s introduction to DDPM, DDIM, score matching, and continuous-time formulations.",
+      "url": "https://arxiv.org/abs/2403.18103"
+    },
+    {
+      "id": "probability-book",
+      "title": "Introduction to Probability for Data Science",
+      "description": "Stanley Chan’s probability textbook, with chapters on regression and statistical inference.",
+      "url": "https://probability4datascience.com/"
+    },
+    {
+      "id": "regression-chapter",
+      "title": "Textbook chapter · Regression",
+      "description": "Read sections 7.1 and 7.4 for the regression and regularization lectures.",
+      "url": "https://probability4datascience.com/files/Chapters/Chapter_07.pdf"
+    },
+    {
+      "id": "stanley-course-notes",
+      "title": "Stanley Chan’s course note index",
+      "description": "Purdue source page for the prior lecture note packets and diffusion tutorial.",
+      "url": "https://engineering.purdue.edu/ChanGroup/ECE50024/note.html"
+    },
+    {
+      "id": "python-guide",
+      "title": "Python tutorial",
+      "description": "Official Python guide to the language and standard data structures.",
+      "url": "https://docs.python.org/3/tutorial/"
+    },
+    {
+      "id": "colab",
+      "title": "Google Colab",
+      "description": "Create and run Python notebooks in your browser.",
+      "url": "https://colab.research.google.com/"
+    },
+    {
+      "id": "cvxpy",
+      "title": "CVXPY user guide",
+      "description": "Model convex optimization problems and solve them in Python.",
+      "url": "https://www.cvxpy.org/tutorial/intro/index.html"
+    },
+    {
+      "id": "matlab-python",
+      "title": "MATLAB–Python reference",
+      "description": "Look up equivalent syntax for matrices, indexing, and common operations.",
+      "url": "https://mathesaurus.sourceforge.net/matlab-python-xref.pdf"
+    },
+    {
+      "id": "latex-guide",
+      "title": "LaTeX introduction",
+      "description": "Overleaf’s guide to typesetting equations and technical documents.",
+      "url": "https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes"
+    },
+    {
+      "id": "latex-homework-template",
+      "title": "Optional LaTeX homework template",
+      "description": "Download the sample LaTeX layout from the Spring 2024 course resources.",
+      "url": "https://raw.githubusercontent.com/guoqi1123/ml1-s2024/main/resources/LaTeXtemplate.zip"
+    },
+    {
+      "id": "latex-homework-example",
+      "title": "LaTeX formatting example",
+      "description": "See how the template lays out equations, figures, and problem headings.",
+      "url": "https://raw.githubusercontent.com/guoqi1123/ml1-s2024/main/resources/LaTeXtemplatePDF.pdf"
+    }
+  ]
+}

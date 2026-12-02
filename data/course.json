@@ -1,0 +1,74 @@
+{
+  "term": "Spring 2027",
+  "instructor": {
+    "name": "Qi Guo",
+    "email": "qiguo@purdue.edu",
+    "profile": "https://engineering.purdue.edu/Engr/People/ptProfile?resource_id=256878"
+  },
+  "brightspace": "https://purdue.brightspace.com/",
+  "catalog": "https://engineering.purdue.edu/ECE/Academics/Undergraduates/UGO/AboutUs/CourseInfo/courseInfo?courseid=739&show=true&type=grad",
+  "calendar": "https://purdue.edu/registrar/calendars/academic/",
+  "creditHours": 3,
+  "termDates": [
+    {
+      "label": "Classes begin",
+      "date": "January 11"
+    },
+    {
+      "label": "Martin Luther King Jr. Day",
+      "date": "January 18"
+    },
+    {
+      "label": "Spring break",
+      "date": "March 15–20"
+    },
+    {
+      "label": "Classes end",
+      "date": "May 1"
+    },
+    {
+      "label": "University finals period",
+      "date": "May 3–8"
+    }
+  ],
+  "syllabus": null,
+  "meetings": [
+    {
+      "label": "ECE 50024-002 (CRN 17000)",
+      "description": "Monday, Wednesday, Friday, 3:30–4:20 p.m. ET · Brown Hall (BHEE) 170",
+      "url": "https://apps.mypurdue.purdue.edu/StudentRegistrationSsb/ssb/searchResults/getFacultyMeetingTimes?term=202720&courseReferenceNumber=17000"
+    },
+    {
+      "label": "STAT 59800-101 (CRN 23903)",
+      "description": "Monday, Wednesday, Friday, 3:30–4:20 p.m. ET · Brown Hall (BHEE) 170",
+      "url": "https://apps.mypurdue.purdue.edu/StudentRegistrationSsb/ssb/searchResults/getFacultyMeetingTimes?term=202720&courseReferenceNumber=23903"
+    },
+    {
+      "label": "ECE 50024-003 (CRN 30467)",
+      "description": "Online, asynchronous",
+      "url": "https://apps.mypurdue.purdue.edu/StudentRegistrationSsb/ssb/searchResults/getFacultyMeetingTimes?term=202720&courseReferenceNumber=30467"
+    },
+    {
+      "label": "ECE 50024-004 (CRN 13232)",
+      "description": "Online, asynchronous",
+      "url": "https://apps.mypurdue.purdue.edu/StudentRegistrationSsb/ssb/searchResults/getFacultyMeetingTimes?term=202720&courseReferenceNumber=13232"
+    },
+    {
+      "label": "ECE 50024-EPE (CRN 29038)",
+      "description": "Online, asynchronous",
+      "url": "https://apps.mypurdue.purdue.edu/StudentRegistrationSsb/ssb/searchResults/getFacultyMeetingTimes?term=202720&courseReferenceNumber=29038"
+    }
+  ],
+  "teachingAssistants": null,
+  "officeHours": null,
+  "policies": [],
+  "announcements": [],
+  "schedule": [],
+  "homework": [],
+  "project": [],
+  "assessments": [],
+  "priorProject": {
+    "label": "Spring 2026 project brief by Stanley H. Chan",
+    "url": "https://drive.google.com/file/d/1sGZWlv4bVIrABogLZSbSjDK6EpARvxeQ/view?usp=sharing"
+  }
+}

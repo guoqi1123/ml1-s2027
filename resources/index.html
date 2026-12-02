@@ -3,11 +3,193 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <meta http-equiv="refresh" content="0; url=../#resources">
-  <title>Resources | ECE 50024</title>
+  <meta name="description" content="Tutorials, Python demonstrations, lecture notes, and tools for ECE 50024.">
+  <title>Resources | ECE 50024 Machine Learning</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../filter.js" defer></script>
 </head>
 <body>
-  <main><p><a href="../#resources">Go to Resources on the Spring 2027 course site</a>.</p></main>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-layout">
+    <aside class="site-sidebar">
+        <a class="site-brand" href="../index.html">
+          <span class="course-code">ECE 50024</span>
+          <strong>Machine Learning</strong>
+          <span>Spring 2027</span>
+        </a>
+        <nav class="site-nav" aria-label="Course navigation">
+          <a href="../schedule/">Schedule and materials</a>
+          <a href="../info/">Course information</a>
+          <div class="nav-group">
+            <a href="../assignments/">Assignments</a>
+            <div class="nav-sub"><a href="../assignments/homeworks.html">Homework</a><a href="../assignments/project.html">Project</a><a href="../assignments/quiz.html">Quizzes and exams</a></div>
+          </div>
+          <div class="nav-group">
+            <a aria-current="page" href="../resources/">Resources</a>
+            <div class="nav-sub"><a href="../resources/tutorial.html">Tutorials</a><a href="../resources/notes.html">Lecture notes</a><a href="../resources/python.html">Python</a><a href="../resources/cvx.html">Convex optimization</a><a href="../resources/latex.html">LaTeX</a></div>
+          </div>
+          <a href="../policies/">Policies</a>
+        </nav>
+        <div class="sidebar-portal"><a href="https://purdue.brightspace.com/">Purdue Brightspace</a></div>
+        </aside>
+    <div class="page">
+      <main id="main" tabindex="-1">
+        <header class="page-header">
+          <p class="page-context">Purdue University · Spring 2027</p>
+          <h1>Resources</h1>
+          <p class="intro">Tutorials, Python demonstrations, lecture notes, and tools for ECE 50024.</p>
+        </header>
+        <div data-catalog>
+    <div class="filters" data-filter hidden>
+      <label for="filter">Find a resource</label>
+      <input type="search" id="filter" autocomplete="off">
+      <span class="filter-count" role="status"></span>
+    </div>
+    <p class="empty" data-empty hidden>No matching entries. Clear the filter to see the full list.</p>
+    <nav class="jump-links" aria-label="Jump to resources"><a href="#tutorials">Tutorials</a><a href="#demos">Python demos</a><a href="#references">Notes, readings, and tools</a></nav><section class="reading-section" id="tutorials" data-unit><h2>Tutorials</h2><ul class="list">
+      <li id="tutorial-python-basics" data-entry="Python basics Python syntax, functions, arrays, and plotting examples.">
+        <a href="https://web.archive.org/web/20251001062533id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_00_python.pdf">Python basics</a>
+        <p>Python syntax, functions, arrays, and plotting examples.</p>
+      </li>
+      <li id="tutorial-linear-algebra" data-entry="Linear algebra review Vectors, norms, matrices, eigenvalues, and matrix calculus.">
+        <a href="https://web.archive.org/web/20220705025835id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_01_algebra.pdf">Linear algebra review</a>
+        <p>Vectors, norms, matrices, eigenvalues, and matrix calculus.</p>
+      </li>
+      <li id="tutorial-probability" data-entry="Probability review Random variables, distributions, expectations, and covariance.">
+        <a href="https://web.archive.org/web/20260520015551id_/https://engineering.purdue.edu/ChanGroup/ECE50024/files/Tutorial_02_prob.pdf">Probability review</a>
+        <p>Random variables, distributions, expectations, and covariance.</p>
+      </li>
+      <li id="tutorial-regression" data-entry="Linear regression examples Set up regression models and fit their coefficients through worked examples.">
+        <a href="https://web.archive.org/web/20240528004950id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_03_regression.pdf">Linear regression examples</a>
+        <p>Set up regression models and fit their coefficients through worked examples.</p>
+      </li>
+      <li id="tutorial-optimization" data-entry="Optimization review Unconstrained and constrained optimization, convexity, and Lagrange multipliers.">
+        <a href="https://web.archive.org/web/20220705025100id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_04_optima.pdf">Optimization review</a>
+        <p>Unconstrained and constrained optimization, convexity, and Lagrange multipliers.</p>
+      </li>
+      <li id="tutorial-image-processing" data-entry="Python for image processing Read, display, and manipulate images as arrays in Python.">
+        <a href="https://drive.google.com/file/d/14NdUkQmDVJ_CwidGtBFVjCSInB-5ZNat/view?usp=drive_link">Python for image processing</a>
+        <p>Read, display, and manipulate images as arrays in Python.</p>
+      </li>
+      <li id="tutorial-numpy-matrices" data-entry="Python for matrices Create, index, and operate on NumPy vectors and matrices.">
+        <a href="https://drive.google.com/file/d/1YuZEDifzWqsZ_jKP9GpQfUg32l2gJ_dA/view?usp=drive_link">Python for matrices</a>
+        <p>Create, index, and operate on NumPy vectors and matrices.</p>
+      </li>
+      <li id="tutorial-plotting" data-entry="Python for plotting Build and label Python figures for data and model outputs.">
+        <a href="https://drive.google.com/file/d/1D-b_AYub_Ox6XZJbnnPUyLCPtBsIhmle/view?usp=drive_link">Python for plotting</a>
+        <p>Build and label Python figures for data and model outputs.</p>
+      </li></ul></section><section class="reading-section" id="demos" data-unit><h2>Python demos</h2><ul class="list">
+      <li id="demo-linear-regression" data-entry="Linear regression Fit a line by least squares and visualize predictions.">
+        <a href="https://web.archive.org/web/20241211155137id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_01.html">Linear regression</a>
+        <p>Fit a line by least squares and visualize predictions.</p>
+      </li>
+      <li id="demo-regression-outliers" data-entry="Linear regression with outliers Compare fitting methods on data with outliers.">
+        <a href="https://web.archive.org/web/20241211145644id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_02.html">Linear regression with outliers</a>
+        <p>Compare fitting methods on data with outliers.</p>
+      </li>
+      <li id="demo-ridge-lasso" data-entry="Ridge and LASSO Compare ridge and LASSO fits as the regularization weight varies.">
+        <a href="https://web.archive.org/web/20241211161828id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_03.html">Ridge and LASSO</a>
+        <p>Compare ridge and LASSO fits as the regularization weight varies.</p>
+      </li>
+      <li id="demo-cvx" data-entry="Convex optimization with CVXPY Express optimization problems in Python and solve them with CVXPY.">
+        <a href="https://web.archive.org/web/20240721215236id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_04.html">Convex optimization with CVXPY</a>
+        <p>Express optimization problems in Python and solve them with CVXPY.</p>
+      </li>
+      <li id="demo-gradient-descent" data-entry="Gradient descent Compare gradient descent, momentum, and stochastic updates.">
+        <a href="https://web.archive.org/web/20240719031408id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_05.html">Gradient descent</a>
+        <p>Compare gradient descent, momentum, and stochastic updates.</p>
+      </li>
+      <li id="demo-constrained-optimization" data-entry="Constrained optimization Project a vector onto a simplex and compare with a CVXPY solution.">
+        <a href="https://web.archive.org/web/20240719043425id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_06.html">Constrained optimization</a>
+        <p>Project a vector onto a simplex and compare with a CVXPY solution.</p>
+      </li>
+      <li id="demo-kernel-methods" data-entry="Kernel methods Compare feature mappings and kernel functions in a Colab notebook from Spring 2024.">
+        <a href="https://colab.research.google.com/drive/1MLeV_6qLEID8SeM5r8DGl1PZ1jZYon2W">Kernel methods</a>
+        <p>Compare feature mappings and kernel functions in a Colab notebook from Spring 2024.</p>
+      </li>
+      <li id="demo-bayesian-decision-rule" data-entry="Bayesian decision rule Explore Gaussian classification boundaries in a Colab notebook from Spring 2024.">
+        <a href="https://colab.research.google.com/drive/1DSN0z1GNAyok8_gC1YbyzmU_xN5Vho7J">Bayesian decision rule</a>
+        <p>Explore Gaussian classification boundaries in a Colab notebook from Spring 2024.</p>
+      </li>
+      <li id="demo-mnist" data-entry="MNIST classification and denoising Train a convolutional classifier and an autoencoder in a Colab notebook from Spring 2024.">
+        <a href="https://colab.research.google.com/drive/1C8tLA5__49o-_3vFk3paxPMfHOgYUctG?usp=sharing">MNIST classification and denoising</a>
+        <p>Train a convolutional classifier and an autoencoder in a Colab notebook from Spring 2024.</p>
+      </li>
+      <li id="demo-bias-variance" data-entry="Bias and variance See how repeated fitting on new samples changes prediction error in a Colab notebook from Spring 2024.">
+        <a href="https://colab.research.google.com/drive/1csJzHHXsKRl7nikCWSHgXdOumiGEHN0w">Bias and variance</a>
+        <p>See how repeated fitting on new samples changes prediction error in a Colab notebook from Spring 2024.</p>
+      </li>
+      <li id="demo-overfitting" data-entry="Overfitting and regularization Explore model complexity, noise, and the effect of LASSO penalization in a Colab notebook from Spring 2024.">
+        <a href="https://colab.research.google.com/drive/1h2UtMI6dTSW0Fm8zqA93QzYduK4KOWoi?usp=sharing">Overfitting and regularization</a>
+        <p>Explore model complexity, noise, and the effect of LASSO penalization in a Colab notebook from Spring 2024.</p>
+      </li>
+      <li id="demo-validation" data-entry="Validation Compare regression models by out-of-sample performance in a Colab notebook from Spring 2024.">
+        <a href="https://colab.research.google.com/drive/1NUhyJYuyCbnVm3F3IKElh_UJ2tUh9j_C">Validation</a>
+        <p>Compare regression models by out-of-sample performance in a Colab notebook from Spring 2024.</p>
+      </li></ul></section><section class="reading-section" id="references" data-unit><h2>Notes, readings, and tools</h2><ul class="list">
+      <li id="notes-background" data-entry="Course notes · Background Stanley Chan’s notes on linear algebra, PCA, probability, and Gaussian whitening.">
+        <a href="https://drive.google.com/file/d/1S6_yHD4NVor4fh5pOLv8SxPT8bM73DgS/view?usp=sharing">Course notes · Background</a>
+        <p>Stanley Chan’s notes on linear algebra, PCA, probability, and Gaussian whitening.</p>
+      </li>
+      <li id="notes-regression" data-entry="Course notes · Regression Stanley Chan’s treatment of linear regression, robust fitting, regularization, and optimization.">
+        <a href="https://drive.google.com/file/d/18Gp_dgoejhYIf_vBUBJpEc3bN-hS4ugh/view?usp=sharing">Course notes · Regression</a>
+        <p>Stanley Chan’s treatment of linear regression, robust fitting, regularization, and optimization.</p>
+      </li>
+      <li id="notes-classification" data-entry="Course notes · Classification Stanley Chan’s treatment of classification, including logistic regression, perceptrons, and support vector machines.">
+        <a href="https://drive.google.com/file/d/1WKmghpgptRDymaNBK6pwlDunc0LxtajQ/view?usp=sharing">Course notes · Classification</a>
+        <p>Stanley Chan’s treatment of classification, including logistic regression, perceptrons, and support vector machines.</p>
+      </li>
+      <li id="notes-learning-theory" data-entry="Course notes · Learning theory Stanley Chan’s notes on generalization, PAC learning, VC dimension, and the bias–variance trade-off.">
+        <a href="https://drive.google.com/file/d/1954AZCVJpSIF5RVGS1fRsjpQdCj-ew1x/view?usp=sharing">Course notes · Learning theory</a>
+        <p>Stanley Chan’s notes on generalization, PAC learning, VC dimension, and the bias–variance trade-off.</p>
+      </li>
+      <li id="diffusion-tutorial" data-entry="Tutorial on diffusion models Stanley Chan’s introduction to DDPM, DDIM, score matching, and continuous-time formulations.">
+        <a href="https://arxiv.org/abs/2403.18103">Tutorial on diffusion models</a>
+        <p>Stanley Chan’s introduction to DDPM, DDIM, score matching, and continuous-time formulations.</p>
+      </li>
+      <li id="probability-book" data-entry="Introduction to Probability for Data Science Stanley Chan’s probability textbook, with chapters on regression and statistical inference.">
+        <a href="https://probability4datascience.com/">Introduction to Probability for Data Science</a>
+        <p>Stanley Chan’s probability textbook, with chapters on regression and statistical inference.</p>
+      </li>
+      <li id="regression-chapter" data-entry="Textbook chapter · Regression Read sections 7.1 and 7.4 for the regression and regularization lectures.">
+        <a href="https://probability4datascience.com/files/Chapters/Chapter_07.pdf">Textbook chapter · Regression</a>
+        <p>Read sections 7.1 and 7.4 for the regression and regularization lectures.</p>
+      </li>
+      <li id="stanley-course-notes" data-entry="Stanley Chan’s course note index Purdue source page for the prior lecture note packets and diffusion tutorial.">
+        <a href="https://engineering.purdue.edu/ChanGroup/ECE50024/note.html">Stanley Chan’s course note index</a>
+        <p>Purdue source page for the prior lecture note packets and diffusion tutorial.</p>
+      </li>
+      <li id="python-guide" data-entry="Python tutorial Official Python guide to the language and standard data structures.">
+        <a href="https://docs.python.org/3/tutorial/">Python tutorial</a>
+        <p>Official Python guide to the language and standard data structures.</p>
+      </li>
+      <li id="colab" data-entry="Google Colab Create and run Python notebooks in your browser.">
+        <a href="https://colab.research.google.com/">Google Colab</a>
+        <p>Create and run Python notebooks in your browser.</p>
+      </li>
+      <li id="cvxpy" data-entry="CVXPY user guide Model convex optimization problems and solve them in Python.">
+        <a href="https://www.cvxpy.org/tutorial/intro/index.html">CVXPY user guide</a>
+        <p>Model convex optimization problems and solve them in Python.</p>
+      </li>
+      <li id="matlab-python" data-entry="MATLAB–Python reference Look up equivalent syntax for matrices, indexing, and common operations.">
+        <a href="https://mathesaurus.sourceforge.net/matlab-python-xref.pdf">MATLAB–Python reference</a>
+        <p>Look up equivalent syntax for matrices, indexing, and common operations.</p>
+      </li>
+      <li id="latex-guide" data-entry="LaTeX introduction Overleaf’s guide to typesetting equations and technical documents.">
+        <a href="https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes">LaTeX introduction</a>
+        <p>Overleaf’s guide to typesetting equations and technical documents.</p>
+      </li>
+      <li id="latex-homework-template" data-entry="Optional LaTeX homework template Download the sample LaTeX layout from the Spring 2024 course resources.">
+        <a href="https://raw.githubusercontent.com/guoqi1123/ml1-s2024/main/resources/LaTeXtemplate.zip">Optional LaTeX homework template</a>
+        <p>Download the sample LaTeX layout from the Spring 2024 course resources.</p>
+      </li>
+      <li id="latex-homework-example" data-entry="LaTeX formatting example See how the template lays out equations, figures, and problem headings.">
+        <a href="https://raw.githubusercontent.com/guoqi1123/ml1-s2024/main/resources/LaTeXtemplatePDF.pdf">LaTeX formatting example</a>
+        <p>See how the template lays out equations, figures, and problem headings.</p>
+      </li></ul></section></div>
+      </main>
+      <footer class="page-footer">ECE 50024 · Spring 2027 · <a href="https://engineering.purdue.edu/ECE">Purdue ECE</a></footer>
+    </div>
+  </div>
 </body>
 </html>

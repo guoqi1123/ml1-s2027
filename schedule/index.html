@@ -3,11 +3,302 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex">
-  <meta http-equiv="refresh" content="0; url=../#schedule">
-  <title>Schedule | ECE 50024</title>
+  <meta name="description" content="Find lecture slides, practice handouts, readings, and demos by topic.">
+  <title>Schedule and materials | ECE 50024 Machine Learning</title>
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../filter.js" defer></script>
 </head>
 <body>
-  <main><p><a href="../#schedule">Go to Schedule on the Spring 2027 course site</a>.</p></main>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="site-layout">
+    <aside class="site-sidebar">
+        <a class="site-brand" href="../index.html">
+          <span class="course-code">ECE 50024</span>
+          <strong>Machine Learning</strong>
+          <span>Spring 2027</span>
+        </a>
+        <nav class="site-nav" aria-label="Course navigation">
+          <a aria-current="page" href="../schedule/">Schedule and materials</a>
+          <a href="../info/">Course information</a>
+          <div class="nav-group">
+            <a href="../assignments/">Assignments</a>
+            <div class="nav-sub"><a href="../assignments/homeworks.html">Homework</a><a href="../assignments/project.html">Project</a><a href="../assignments/quiz.html">Quizzes and exams</a></div>
+          </div>
+          <div class="nav-group">
+            <a href="../resources/">Resources</a>
+            <div class="nav-sub"><a href="../resources/tutorial.html">Tutorials</a><a href="../resources/notes.html">Lecture notes</a><a href="../resources/python.html">Python</a><a href="../resources/cvx.html">Convex optimization</a><a href="../resources/latex.html">LaTeX</a></div>
+          </div>
+          <a href="../policies/">Policies</a>
+        </nav>
+        <div class="sidebar-portal"><a href="https://purdue.brightspace.com/">Purdue Brightspace</a></div>
+        </aside>
+    <div class="page">
+      <main id="main" tabindex="-1">
+        <header class="page-header">
+          <p class="page-context">Purdue University · Spring 2027</p>
+          <h1>Schedule and materials</h1>
+
+        </header>
+
+        <div class="release-status">
+          <strong>Spring 2027 lecture schedule</strong>
+          <p>Dated lecture topics and materials will appear here as they are posted. The reference materials below are available now.</p>
+        </div>
+    <section data-catalog aria-labelledby="reference-heading">
+      <h2 id="reference-heading">Lecture materials from prior offerings</h2>
+      <p class="compact muted">HW 0 is Qi Guo’s earlier diagnostic handout. The slide decks and other handouts are by Stanley H. Chan.</p>
+
+    <div class="filters" data-filter hidden>
+      <label for="filter">Find a lecture or topic</label>
+      <input type="search" id="filter" autocomplete="off">
+      <span class="filter-count" role="status"></span>
+    </div>
+    <p class="empty" data-empty hidden>No matching entries. Clear the filter to see the full list.</p>
+
+      <nav class="jump-links" aria-label="Jump to a topic"><a href="#preparation">Preparation</a><a href="#regression-and-optimization">Regression and optimization</a><a href="#classification-and-estimation">Classification and estimation</a><a href="#classifier-robustness">Classifier robustness</a><a href="#generative-models">Generative models</a><a href="#learning-theory">Learning theory</a></nav>
+
+        <section class="unit" data-unit id="preparation">
+          <h3>Preparation</h3>
+          <table class="materials" aria-label="Preparation">
+            <colgroup><col class="topic-col"><col class="handout-col"><col class="supplement-col"></colgroup>
+            <thead><tr><th scope="col">Topic</th><th scope="col">Slides and handouts</th><th scope="col">Readings and demos</th></tr></thead>
+            <tbody>
+      <tr id="lecture-00" data-entry="lecture 0 lecture 00 L00 Course overview and probability review Preparation diagnostic prerequisites probability review Bayes rule conditioning homework 0 hw 0 hw0 Python basics Probability review">
+        <th scope="row"><span class="lesson-tag">Lecture 00</span>Course overview and probability review</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Homework 0 on Course overview and probability review, prior offering by Qi Guo" href="https://raw.githubusercontent.com/guoqi1123/ml1-s2024/main/assignments/hw0.pdf">HW 0</a></div></td>
+        <td><div class="reading-links"><a href="https://web.archive.org/web/20251001062533id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_00_python.pdf">Python basics</a><a href="https://web.archive.org/web/20260520015551id_/https://engineering.purdue.edu/ChanGroup/ECE50024/files/Tutorial_02_prob.pdf">Probability review</a></div></td>
+      </tr></tbody>
+          </table>
+        </section>
+        <section class="unit" data-unit id="regression-and-optimization">
+          <h3>Regression and optimization</h3>
+          <table class="materials" aria-label="Regression and optimization">
+            <colgroup><col class="topic-col"><col class="handout-col"><col class="supplement-col"></colgroup>
+            <thead><tr><th scope="col">Topic</th><th scope="col">Slides and handouts</th><th scope="col">Readings and demos</th></tr></thead>
+            <tbody>
+      <tr id="lecture-01" data-entry="lecture 1 lecture 01 L01 Linear Regression Concept and Geometry Regression and optimization ordinary least squares normal equations projections training loss basis fitting homework 1 hw 1 hw1 Linear algebra review Linear regression demo">
+        <th scope="row"><span class="lesson-tag">Lecture 01</span>Linear Regression Concept and Geometry</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 1, Linear Regression Concept and Geometry" href="https://drive.google.com/file/d/1blslJnO-OB8RJnRd7v963KXs45vOGNR2/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 1 on Linear Regression Concept and Geometry, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/197TwTHq8uwJpxiQy41NQ-yNTOewgVY01/view?usp=drive_link">HW 1</a></div></td>
+        <td><div class="reading-links"><a href="https://web.archive.org/web/20220705025835id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_01_algebra.pdf">Linear algebra review</a><a href="https://web.archive.org/web/20241211155137id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_01.html">Linear regression demo</a></div></td>
+      </tr>
+      <tr id="lecture-02" data-entry="lecture 2 lecture 02 L02 Underdetermined and overdetermined systems Regression and optimization least squares minimum norm pseudoinverse rank column space autoregression homework 2 hw 2 hw2 Regression examples Regression with outliers demo">
+        <th scope="row"><span class="lesson-tag">Lecture 02</span>Underdetermined and overdetermined systems</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 2, Underdetermined and overdetermined systems" href="https://drive.google.com/file/d/1t1KCF6UQ0B_-hQ07NNCKSzvzY4Vz8-v-/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 2 on Underdetermined and overdetermined systems, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1_q9Zb0y0bbu797bJuXwR7-2Vrqpi4z57/view?usp=drive_link">HW 2</a></div></td>
+        <td><div class="reading-links"><a href="https://web.archive.org/web/20240528004950id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_03_regression.pdf">Regression examples</a><a href="https://web.archive.org/web/20241211145644id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_02.html">Regression with outliers demo</a></div></td>
+      </tr>
+      <tr id="lecture-03" data-entry="lecture 3 lecture 03 L03 L1 and L2 regularization Regression and optimization ridge LASSO shrinkage sparsity regularization outliers homework 3 hw 3 hw3 Ridge and LASSO demo">
+        <th scope="row"><span class="lesson-tag">Lecture 03</span>L1 and L2 regularization</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 3, L1 and L2 regularization" href="https://drive.google.com/file/d/1dHLJAIe7V4OKa_tc0T5SvWA9Sjc6TIe6/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 3 on L1 and L2 regularization, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1rrpavBg2lv7sflKud5yVU7v8EuCb91fC/view?usp=drive_link">HW 3</a></div></td>
+        <td><div class="reading-links"><a href="https://web.archive.org/web/20241211161828id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_03.html">Ridge and LASSO demo</a></div></td>
+      </tr>
+      <tr id="lecture-04" data-entry="lecture 4 lecture 04 L04 Kernel Methods Regression and optimization kernel trick support vector machines SVM radial basis RBF dual homework 4 hw 4 hw4 Kernel methods demo">
+        <th scope="row"><span class="lesson-tag">Lecture 04</span>Kernel Methods</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 4, Kernel Methods" href="https://drive.google.com/file/d/1FCoUkzI3pvnQEqkqDC57PG7rv0yJVuhk/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 4 on Kernel Methods, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1nlI8kgaYFYiZXKVIHqDcRmn0ys1Dnn4l/view?usp=drive_link">HW 4</a></div></td>
+        <td><div class="reading-links"><a href="https://colab.research.google.com/drive/1MLeV_6qLEID8SeM5r8DGl1PZ1jZYon2W">Kernel methods demo</a></div></td>
+      </tr>
+      <tr id="lecture-05" data-entry="lecture 5 lecture 05 L05 Optimization, optimality, and convexity Regression and optimization convex functions Hessian constraints KKT Lagrange CVXPY homework 5 hw 5 hw5 Optimization review CVXPY demo">
+        <th scope="row"><span class="lesson-tag">Lecture 05</span>Optimization, optimality, and convexity</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 5, Optimization, optimality, and convexity" href="https://drive.google.com/file/d/1f13TiP9DrmkA8kLR0DjYm5jXOmNcGz3s/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 5 on Optimization, optimality, and convexity, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1JFqXPD6RJFwWy_pnorBJ3YWcMC9P8brW/view?usp=drive_link">HW 5</a></div></td>
+        <td><div class="reading-links"><a href="https://web.archive.org/web/20220705025100id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/Tutorial_04_optima.pdf">Optimization review</a><a href="https://web.archive.org/web/20240721215236id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_04.html">CVXPY demo</a></div></td>
+      </tr>
+      <tr id="lecture-06" data-entry="lecture 6 lecture 06 L06 Gradient Descent Regression and optimization step size momentum stochastic gradient descent SGD convergence homework 6 hw 6 hw6 Gradient descent demo">
+        <th scope="row"><span class="lesson-tag">Lecture 06</span>Gradient Descent</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 6, Gradient Descent" href="https://drive.google.com/file/d/1X0g82XlYUfIGMf5LuTFOfYELYX2kxjX1/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 6 on Gradient Descent, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1vB6YgmY3GrKv9G7ZNCzhQM3dRrevRZAj/view?usp=drive_link">HW 6</a></div></td>
+        <td><div class="reading-links"><a href="https://web.archive.org/web/20240719031408id_/https://engineering.purdue.edu/ChanGroup/ECE595/files/ECE595_demo_05.html">Gradient descent demo</a></div></td>
+      </tr></tbody>
+          </table>
+        </section>
+        <section class="unit" data-unit id="classification-and-estimation">
+          <h3>Classification and estimation</h3>
+          <table class="materials" aria-label="Classification and estimation">
+            <colgroup><col class="topic-col"><col class="handout-col"><col class="supplement-col"></colgroup>
+            <thead><tr><th scope="col">Topic</th><th scope="col">Slides and handouts</th><th scope="col">Readings and demos</th></tr></thead>
+            <tbody>
+      <tr id="lecture-07" data-entry="lecture 7 lecture 07 L07 Linear Discriminant Analysis Classification and estimation Fisher LDA discriminant Gaussian decision boundary homework 7 hw 7 hw7 Classification notes">
+        <th scope="row"><span class="lesson-tag">Lecture 07</span>Linear Discriminant Analysis</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 7, Linear Discriminant Analysis" href="https://drive.google.com/file/d/1BX5a42XX9LCGCycPmmdTksXy1EM3ja4X/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 7 on Linear Discriminant Analysis, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1yFf2R1Pvq-eGUv0oclm0Ki3os2X6VU2F/view?usp=drive_link">HW 7</a></div></td>
+        <td><div class="reading-links"><a href="https://drive.google.com/file/d/1WKmghpgptRDymaNBK6pwlDunc0LxtajQ/view?usp=sharing">Classification notes</a></div></td>
+      </tr>
+      <tr id="lecture-08" data-entry="lecture 8 lecture 08 L08 Linear Separability Classification and estimation linear separator separating hyperplane multiclass one versus all homework 8 hw 8 hw8">
+        <th scope="row"><span class="lesson-tag">Lecture 08</span>Linear Separability</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 8, Linear Separability" href="https://drive.google.com/file/d/1caYgp9guvqowb-v6bz7p4Hm_rY8EA6xF/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 8 on Linear Separability, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1SQ0h4wmAtBznJ9BilKNWsrsZKPSOeekM/view?usp=drive_link">HW 8</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-09" data-entry="lecture 9 lecture 09 L09 Bayesian Decision Classification and estimation Bayes rule posterior Gaussian class conditional prior homework 9 hw 9 hw9 Probability review Bayesian decision demo">
+        <th scope="row"><span class="lesson-tag">Lecture 09</span>Bayesian Decision</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 9, Bayesian Decision" href="https://drive.google.com/file/d/1KntYhxLgMm-TgEp-70kUT-YtHkrI0tki/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 9 on Bayesian Decision, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1VKbmkx1LYcQcLBem9dgjKIpy3A2TRshq/view?usp=drive_link">HW 9</a></div></td>
+        <td><div class="reading-links"><a href="https://web.archive.org/web/20260520015551id_/https://engineering.purdue.edu/ChanGroup/ECE50024/files/Tutorial_02_prob.pdf">Probability review</a><a href="https://colab.research.google.com/drive/1DSN0z1GNAyok8_gC1YbyzmU_xN5Vho7J">Bayesian decision demo</a></div></td>
+      </tr>
+      <tr id="lecture-10" data-entry="lecture 10 lecture 10 L10 Probability of error and decision costs Classification and estimation Bayes risk ROC precision recall true positive false positive homework 10 hw 10 hw10">
+        <th scope="row"><span class="lesson-tag">Lecture 10</span>Probability of error and decision costs</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 10, Probability of error and decision costs" href="https://drive.google.com/file/d/1h1jhvb1R5Kyr1XgmehtmgPE8bYVWaYPR/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 10 on Probability of error and decision costs, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/10or8HUXOsxjQYVfKrOslUAdjuehZClvr/view?usp=drive_link">HW 10</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-11" data-entry="lecture 11 lecture 11 L11 Model parameter estimation Classification and estimation likelihood MLE posterior MAP conjugate prior homework 11 hw 11 hw11">
+        <th scope="row"><span class="lesson-tag">Lecture 11</span>Model parameter estimation</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 11, Model parameter estimation" href="https://drive.google.com/file/d/1MMh7QXaYdUwfdrZr4Q3LpVhNdJcmRdyN/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 11 on Model parameter estimation, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1yA7BvegKqTYO3AGXrTpCqTJITQpoGjaf/view?usp=drive_link">HW 11</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-12" data-entry="lecture 12 lecture 12 L12 Bayesian classification and least squares Classification and estimation least squares likelihood classification surrogate loss regression ">
+        <th scope="row"><span class="lesson-tag">Lecture 12</span>Bayesian classification and least squares</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 12, Bayesian classification and least squares" href="https://drive.google.com/file/d/1_gP6JR-8-zrxaQuWbNqNQfZq9BxpIIyO/view?usp=drive_link">Slides</a></div></td>
+        <td></td>
+      </tr></tbody>
+          </table>
+        </section>
+        <section class="unit" data-unit id="classifier-robustness">
+          <h3>Classifier robustness</h3>
+          <table class="materials" aria-label="Classifier robustness">
+            <colgroup><col class="topic-col"><col class="handout-col"><col class="supplement-col"></colgroup>
+            <thead><tr><th scope="col">Topic</th><th scope="col">Slides and handouts</th><th scope="col">Readings and demos</th></tr></thead>
+            <tbody>
+      <tr id="lecture-13" data-entry="lecture 13 lecture 13 L13 Adversarial Vulnerability of Classifiers Classifier robustness robustness sensitivity decision boundary input perturbations homework 13 hw 13 hw13">
+        <th scope="row"><span class="lesson-tag">Lecture 13</span>Adversarial Vulnerability of Classifiers</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 13, Adversarial Vulnerability of Classifiers" href="https://drive.google.com/file/d/1xmtkNfPubRVOhGZp_R1SG5PcQemDHBBZ/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 13 on Adversarial Vulnerability of Classifiers, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1jAQ_iJrhIvUsIBmwU1LGquiBRn267MIN/view?usp=drive_link">HW 13</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-14" data-entry="lecture 14 lecture 14 L14 Minimum-Norm Perturbation Classifier robustness robustness minimum norm distance decision boundary homework 14 hw 14 hw14">
+        <th scope="row"><span class="lesson-tag">Lecture 14</span>Minimum-Norm Perturbation</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 14, Minimum-Norm Perturbation" href="https://drive.google.com/file/d/1At-3lQQol5ZNTCCq6znxaDLOy_4LcJrk/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 14 on Minimum-Norm Perturbation, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1laLf7LSUnC21oYCVE3-ST15RKFGtKphd/view?usp=drive_link">HW 14</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-15" data-entry="lecture 15 lecture 15 L15 Max-loss and regularized perturbation Classifier robustness robustness max loss regularization perturbations homework 15 hw 15 hw15">
+        <th scope="row"><span class="lesson-tag">Lecture 15</span>Max-loss and regularized perturbation</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 15, Max-loss and regularized perturbation" href="https://drive.google.com/file/d/1-OyGrawrSOIdq8RzPiv5_LxGfhPLZY_A/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 15 on Max-loss and regularized perturbation, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1cpHT8F2O5Ek_dVD-A53J2Khw5_U5Ig7P/view?usp=drive_link">HW 15</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-16" data-entry="lecture 16 lecture 16 L16 Improving robustness Classifier robustness robust training preprocessing randomization defense homework 16 hw 16 hw16">
+        <th scope="row"><span class="lesson-tag">Lecture 16</span>Improving robustness</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 16, Improving robustness" href="https://drive.google.com/file/d/1R97FLiJOsVWUNUQCysB5JAZy7Qlt5bDI/view?usp=sharing">Slides</a><a class="material-link" aria-label="Homework 16 on Improving robustness, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/16pnFsbpPP1lOXLQGXCHwVGzpYOq8kLIh/view?usp=drive_link">HW 16</a></div></td>
+        <td></td>
+      </tr></tbody>
+          </table>
+        </section>
+        <section class="unit" data-unit id="generative-models">
+          <h3>Generative models</h3>
+          <table class="materials" aria-label="Generative models">
+            <colgroup><col class="topic-col"><col class="handout-col"><col class="supplement-col"></colgroup>
+            <thead><tr><th scope="col">Topic</th><th scope="col">Slides and handouts</th><th scope="col">Readings and demos</th></tr></thead>
+            <tbody>
+      <tr id="lecture-17" data-entry="lecture 17 lecture 17 L17 Variational autoencoders Generative models VAE generative latent variables encoder decoder homework 17 hw 17 hw17">
+        <th scope="row"><span class="lesson-tag">Lecture 17</span>Variational autoencoders</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 17, Variational autoencoders" href="https://drive.google.com/file/d/1QijW2BaF6GEqCzwPMy99SpfXJWc2zMEh/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 17 on Variational autoencoders, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1MTb_x0uxvwcKh-DJoYU251o2-SP4HEiZ/view?usp=drive_link">HW 17</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-18" data-entry="lecture 18 lecture 18 L18 VAE evidence lower bound Generative models ELBO Jensen inequality KL divergence VAE variational inference homework 18 hw 18 hw18">
+        <th scope="row"><span class="lesson-tag">Lecture 18</span>VAE evidence lower bound</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 18, VAE evidence lower bound" href="https://drive.google.com/file/d/1fB9RIk_ivVRaD7vfRdlkv_rDd2Hsrv59/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 18 on VAE evidence lower bound, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1D7aIhzdfVi8AvzVE2n3uAEQ_nHjnxoi-/view?usp=drive_link">HW 18</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-19" data-entry="lecture 19 lecture 19 L19 Reparameterization Trick Generative models VAE sampling differentiation gradients homework 19 hw 19 hw19">
+        <th scope="row"><span class="lesson-tag">Lecture 19</span>Reparameterization Trick</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 19, Reparameterization Trick" href="https://drive.google.com/file/d/1qYKfCDoz85bDSmLco7wsO7QmaozTKCyJ/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 19 on Reparameterization Trick, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1zuwdPqv7KydjUmJoqGqQ3nect42rRWQx/view?usp=drive_link">HW 19</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-20" data-entry="lecture 20 lecture 20 L20 DDPM building blocks Generative models diffusion forward noising Gaussian generative Markov chain homework 20 hw 20 hw20 Diffusion models tutorial">
+        <th scope="row"><span class="lesson-tag">Lecture 20</span>DDPM building blocks</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 20, DDPM building blocks" href="https://drive.google.com/file/d/1gu8YYr9hmKz95ZOUXyD5jfdPhoRsP6R8/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 20 on DDPM building blocks, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1SDxI8XsERIs7v_AeR8EhekxQLSyX6h2A/view?usp=drive_link">HW 20</a></div></td>
+        <td><div class="reading-links"><a href="https://arxiv.org/abs/2403.18103">Diffusion models tutorial</a></div></td>
+      </tr>
+      <tr id="lecture-21" data-entry="lecture 21 lecture 21 L21 DDPM evidence lower bound Generative models diffusion ELBO consistency reconstruction prior homework 21 hw 21 hw21">
+        <th scope="row"><span class="lesson-tag">Lecture 21</span>DDPM evidence lower bound</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 21, DDPM evidence lower bound" href="https://drive.google.com/file/d/1bHgIwYzQlNKtfNTgjYlXSP5eqdExUk_2/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 21 on DDPM evidence lower bound, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1LpZxN455_EBKSjHa7_Pu9JMXtFujIteH/view?usp=drive_link">HW 21</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-22" data-entry="lecture 22 lecture 22 L22 DDPM denoising Generative models diffusion reverse Gaussian conditional posterior denoiser homework 22 hw 22 hw22">
+        <th scope="row"><span class="lesson-tag">Lecture 22</span>DDPM denoising</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 22, DDPM denoising" href="https://drive.google.com/file/d/1CsSxr1rz5EtOVA4_wwJ25640G6nzfkfr/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 22 on DDPM denoising, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1Km5RSjo_MxxFc1j_gXHb9nfmJsi_Gn1a/view?usp=drive_link">HW 22</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-23" data-entry="lecture 23 lecture 23 L23 Training and Inference of DDPM Generative models diffusion noise prediction training sampling reverse process homework 23 hw 23 hw23">
+        <th scope="row"><span class="lesson-tag">Lecture 23</span>Training and Inference of DDPM</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 23, Training and Inference of DDPM" href="https://drive.google.com/file/d/1r31TH71lLbRZ6REBhOUvZ3gGSxfR418-/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 23 on Training and Inference of DDPM, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1T6AVRNZmerChn7zFDbvn0ntGFWUIqbEi/view?usp=drive_link">HW 23</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-24" data-entry="lecture 24 lecture 24 L24 Score matching and Langevin Sampling Generative models Langevin dynamics score gradient log density diffusion sampling homework 24 hw 24 hw24">
+        <th scope="row"><span class="lesson-tag">Lecture 24</span>Score matching and Langevin Sampling</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 24, Score matching and Langevin Sampling" href="https://drive.google.com/file/d/1GdKP8wM2elRj-1-nZaQBALiVS1txRZZF/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 24 on Score matching and Langevin Sampling, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1L9nbi716IDltBp3khG2gM57tmtesAou2/view?usp=drive_link">HW 24</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-25" data-entry="lecture 25 lecture 25 L25 Score matching techniques Generative models explicit implicit denoising score matching diffusion homework 25 hw 25 hw25">
+        <th scope="row"><span class="lesson-tag">Lecture 25</span>Score matching techniques</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 25, Score matching techniques" href="https://drive.google.com/file/d/1xWzeZFfusT3QuU-zDMn73y7yqZlvYrNN/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 25 on Score matching techniques, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1y5EzTSdJPSLBAyGjYwkIyVrSul1gXow4/view?usp=drive_link">HW 25</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-26" data-entry="lecture 26 lecture 26 L26 Stochastic differential equations Generative models SDE forward reverse continuous time diffusion homework 26 hw 26 hw26">
+        <th scope="row"><span class="lesson-tag">Lecture 26</span>Stochastic differential equations</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 26, Stochastic differential equations" href="https://drive.google.com/file/d/18a9Qk4bCyZ90vObAhP4BWkUkT_0qnh7b/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 26 on Stochastic differential equations, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1yOanNh6bdErBYr-zVfvlYy2mQy1WxyaN/view?usp=drive_link">HW 26</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-27" data-entry="lecture 27 lecture 27 L27 Brownian Motion Generative models Wiener process random walk diffusion heat equation homework 27 hw 27 hw27">
+        <th scope="row"><span class="lesson-tag">Lecture 27</span>Brownian Motion</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 27, Brownian Motion" href="https://drive.google.com/file/d/1NWEnorCzlEXEcHSD_CePOBztJU_4Fn6O/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 27 on Brownian Motion, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1QdImAvH-iyeidwojOTumaskoyxyFrWRE/view?usp=drive_link">HW 27</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-28" data-entry="lecture 28 lecture 28 L28 Fokker-Planck Equation Generative models Fokker Planck probability density diffusion Markov process homework 28 hw 28 hw28">
+        <th scope="row"><span class="lesson-tag">Lecture 28</span>Fokker-Planck Equation</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 28, Fokker-Planck Equation" href="https://drive.google.com/file/d/1IKtA9yfwiXGrmLJZgn6_R0sopl2ty7kK/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 28 on Fokker-Planck Equation, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/12mBULBsXeBIZ9D_yFhqMbQGcnTYlmfAX/view?usp=drive_link">HW 28</a></div></td>
+        <td></td>
+      </tr></tbody>
+          </table>
+        </section>
+        <section class="unit" data-unit id="learning-theory">
+          <h3>Learning theory</h3>
+          <table class="materials" aria-label="Learning theory">
+            <colgroup><col class="topic-col"><col class="handout-col"><col class="supplement-col"></colgroup>
+            <thead><tr><th scope="col">Topic</th><th scope="col">Slides and handouts</th><th scope="col">Readings and demos</th></tr></thead>
+            <tbody>
+      <tr id="lecture-29" data-entry="lecture 29 lecture 29 L29 Is learning feasible? Learning theory generalization empirical population risk feasible PAC learning homework 30 hw 30 hw30 Learning theory notes">
+        <th scope="row"><span class="lesson-tag">Lecture 29</span>Is learning feasible?</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 29, Is learning feasible?" href="https://drive.google.com/file/d/1pwfcX9fG3vxzZeaWRT_z3oMxOChaJ0XY/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 30 on Is learning feasible?, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1LAO55d9UsIizlOMycIrgiHtHoyTVGR3g/view?usp=drive_link">HW 30</a></div></td>
+        <td><div class="reading-links"><a href="https://drive.google.com/file/d/1954AZCVJpSIF5RVGS1fRsjpQdCj-ew1x/view?usp=sharing">Learning theory notes</a></div></td>
+      </tr>
+      <tr id="lecture-30" data-entry="lecture 30 lecture 30 L30 Probability inequalities Learning theory Markov Chebyshev Chernoff Hoeffding concentration bounds homework 29 hw 29 hw29">
+        <th scope="row"><span class="lesson-tag">Lecture 30</span>Probability inequalities</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 30, Probability inequalities" href="https://drive.google.com/file/d/1y1UI1o1XoTvIAYlDZW5mg3mFDZto8DgY/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 29 on Probability inequalities, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1WmfIXCp1WDKG3mRpRgveq7mVjO9Y5Qp_/view?usp=drive_link">HW 29</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-31" data-entry="lecture 31 lecture 31 L31 Generalization bound Learning theory PAC empirical risk finite hypothesis class sample complexity ">
+        <th scope="row"><span class="lesson-tag">Lecture 31</span>Generalization bound</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 31, Generalization bound" href="https://drive.google.com/file/d/1qX0RI8FZ67U1eBdcmrE2CTSdjF60rGbF/view?usp=drive_link">Slides</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-32" data-entry="lecture 32 lecture 32 L32 Growth function Learning theory dichotomy shattering hypothesis class growth function homework 32 hw 32 hw32">
+        <th scope="row"><span class="lesson-tag">Lecture 32</span>Growth function</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 32, Growth function" href="https://drive.google.com/file/d/1_QlwEwTXtgp50yGfK7ulRFRRyalU-eZD/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 32 on Growth function, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1QIupDxy1eAaqMNXP9DbIlnebXmmg8Wm5/view?usp=drive_link">HW 32</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-33" data-entry="lecture 33 lecture 33 L33 VC dimension Learning theory Vapnik Chervonenkis VC dimension shattering sample complexity homework 33 hw 33 hw33">
+        <th scope="row"><span class="lesson-tag">Lecture 33</span>VC dimension</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 33, VC dimension" href="https://drive.google.com/file/d/1P_7ti4TpXSjPg8ye4MQLLuVGK0A_jOIV/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 33 on VC dimension, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/15nJ-2AQ8FU43ylMI8JlFL088QXvBTHDL/view?usp=drive_link">HW 33</a></div></td>
+        <td></td>
+      </tr>
+      <tr id="lecture-34" data-entry="lecture 34 lecture 34 L34 Bias and Variance Learning theory bias variance decomposition learning curves prediction error homework 34 hw 34 hw34 Bias–variance demo">
+        <th scope="row"><span class="lesson-tag">Lecture 34</span>Bias and Variance</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 34, Bias and Variance" href="https://drive.google.com/file/d/115HUTPfkwF7EXjNVmV1tdxEj2I2kZcx1/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 34 on Bias and Variance, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1zAOHbBVl0yzTPNMBCC8uE79ZJ8Ry-GD-/view?usp=drive_link">HW 34</a></div></td>
+        <td><div class="reading-links"><a href="https://colab.research.google.com/drive/1csJzHHXsKRl7nikCWSHgXdOumiGEHN0w">Bias–variance demo</a></div></td>
+      </tr>
+      <tr id="lecture-35" data-entry="lecture 35 lecture 35 L35 Overfitting Learning theory overfitting noise generalization model complexity homework 35 hw 35 hw35 Overfitting demo">
+        <th scope="row"><span class="lesson-tag">Lecture 35</span>Overfitting</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 35, Overfitting" href="https://drive.google.com/file/d/1TixSkJywN-jHwAzullwfKm96QJbJUaBJ/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 35 on Overfitting, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/19blYXDGpp5PkmcvNzOTksc4VNBxtAQe3/view?usp=drive_link">HW 35</a></div></td>
+        <td><div class="reading-links"><a href="https://colab.research.google.com/drive/1h2UtMI6dTSW0Fm8zqA93QzYduK4KOWoi?usp=sharing">Overfitting demo</a></div></td>
+      </tr>
+      <tr id="lecture-36" data-entry="lecture 36 lecture 36 L36 Regularization Learning theory penalty regularization soft constraints validation homework 36 hw 36 hw36 Validation demo">
+        <th scope="row"><span class="lesson-tag">Lecture 36</span>Regularization</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 36, Regularization" href="https://drive.google.com/file/d/1TFBXRX4QnlmSGbhBkuj3il1WKOEWCz9k/view?usp=drive_link">Slides</a><a class="material-link" aria-label="Homework 36 on Regularization, prior offering by Stanley H. Chan" href="https://drive.google.com/file/d/1geI_S8m3yFVvqSerSRnRuf5Mb7sgR0XT/view?usp=drive_link">HW 36</a></div></td>
+        <td><div class="reading-links"><a href="https://colab.research.google.com/drive/1NUhyJYuyCbnVm3F3IKElh_UJ2tUh9j_C">Validation demo</a></div></td>
+      </tr>
+      <tr id="lecture-37" data-entry="lecture 37 lecture 37 L37 Practical advice and course wrap-up Learning theory debugging sampling bias data snooping objectives optimization ">
+        <th scope="row"><span class="lesson-tag">Lecture 37</span>Practical advice and course wrap-up</th>
+        <td><div class="material-links"><a class="material-link" aria-label="Slides for lecture 37, Practical advice and course wrap-up" href="https://drive.google.com/file/d/128OFzcfgJOsx2GdaANrDiyXns3RzXIfv/view?usp=drive_link">Slides</a></div></td>
+        <td></td>
+      </tr></tbody>
+          </table>
+        </section>
+    </section>
+      </main>
+      <footer class="page-footer">ECE 50024 · Spring 2027 · <a href="https://engineering.purdue.edu/ECE">Purdue ECE</a></footer>
+    </div>
+  </div>
 </body>
 </html>
